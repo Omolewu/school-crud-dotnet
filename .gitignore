@@ -1,0 +1,65 @@
+# .gitignore for .NET / ASP.NET Core projects
+
+# Build outputs
+/bin/
+/obj/
+/publish/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider, JetBrains
+.idea/
+
+# VS Code (optional - keep if you want to share workspace settings)
+.vscode/
+
+# Logs, test results, coverage
+*.log
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# NuGet / packages
+*.nupkg
+packages/
+.project.lock.json
+project.lock.json
+
+# Database files
+*.mdf
+*.ldf
+*.sqlite
+*.db
+*.db-journal
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Tooling
+*.vsix
+*.ncrunch*
+_ReSharper*/
+*.DotSettings.user
+
+# Publish / Docker artifacts
+docker-compose.override.yml
+**/bin/**/PublishProfiles/
+**/obj/**/DockerTemp/
+
+# Secrets / environment files (do not commit secrets)
+.env
+.env.*.local
+secrets.json
+appsettings.*.Local.json
+appsettings.*.Development.json
+appsettings.Secrets.json
+
+# Optional: ignore local appsettings if they contain secrets
+appsettings.json
